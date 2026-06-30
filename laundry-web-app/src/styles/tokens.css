@@ -1,0 +1,11 @@
+:root {
+  --color-canvas: #f4f1ea;
+  --color-panel: #ffffff;
+  --color-line: #d8d2c8;
+  --color-text: #1f2937;
+  --color-muted: #6b7280;
+  --color-brand: #0f766e;
+  --color-success: #15803d;
+  --color-warning: #b45309;
+  --color-danger: #b91c1c;
+}

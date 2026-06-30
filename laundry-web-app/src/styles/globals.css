@@ -1,0 +1,79 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-line;
+  }
+
+  body {
+    @apply m-0 bg-canvas text-text antialiased;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  a {
+    @apply text-brand no-underline transition hover:text-slate-900;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer components {
+  .app-loading-shell,
+  .app-boot-screen {
+    @apply fixed inset-0 z-50 grid place-items-center bg-[rgba(244,241,234,0.95)] px-4 backdrop-blur-sm;
+  }
+
+  .app-loading-shell__card,
+  .app-boot-screen__card {
+    @apply w-full max-w-md rounded-[24px] border border-line bg-white p-6 shadow-[0_20px_60px_rgba(15,23,42,0.12)];
+  }
+
+  .app-loading-shell__badge,
+  .app-boot-screen__badge {
+    @apply inline-flex rounded-full bg-[rgba(15,118,110,0.12)] px-3 py-1 text-xs font-bold uppercase tracking-[0.16em] text-brand;
+  }
+
+  .app-loading-shell h1,
+  .app-boot-screen h2 {
+    @apply mt-4 text-2xl font-extrabold text-text;
+  }
+
+  .app-loading-shell p,
+  .app-boot-screen p {
+    @apply mt-3 text-sm leading-6 text-muted;
+  }
+
+  .connectivity-banner {
+    @apply sticky top-0 z-40 border-b border-amber-300 bg-amber-100 px-4 py-3 text-sm font-medium text-amber-900;
+  }
+
+  .install-prompt-card {
+    @apply border-b border-line bg-[rgba(255,255,255,0.9)] px-4 py-4 backdrop-blur-sm sm:px-6;
+  }
+
+  .install-prompt-card__content {
+    @apply mx-auto max-w-[1600px] space-y-2;
+  }
+
+  .install-prompt-card__eyebrow {
+    @apply text-xs font-bold uppercase tracking-[0.18em] text-brand;
+  }
+
+  .install-prompt-card__content h2 {
+    @apply text-lg font-extrabold text-text;
+  }
+
+  .install-prompt-card__content p {
+    @apply text-sm leading-6 text-muted;
+  }
+
+  .install-prompt-card__actions {
+    @apply mx-auto mt-4 flex max-w-[1600px] items-start;
+  }
+}

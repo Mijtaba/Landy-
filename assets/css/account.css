@@ -1,0 +1,123 @@
+/**
+ * My Account styles for Laundry Service Plugin.
+ */
+.laundry-account-orders {
+	display: grid;
+	gap: 18px;
+}
+
+.laundry-order-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 18px;
+}
+
+.laundry-order-card__header {
+	align-items: flex-start;
+	display: flex;
+	gap: 12px;
+	justify-content: space-between;
+	margin-bottom: 16px;
+}
+
+.laundry-order-card h3 {
+	margin: 0 0 8px;
+}
+
+.laundry-status-badge,
+.laundry-payment-badge {
+	border-radius: 999px;
+	display: inline-flex;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1;
+	padding: 7px 10px;
+}
+
+.laundry-status-badge--current {
+	background: #e7f5ff;
+	color: #075985;
+}
+
+.laundry-payment-badge {
+	background: #f0fdf4;
+	color: #166534;
+	white-space: nowrap;
+}
+
+.laundry-status-timeline {
+	display: grid;
+	gap: 8px;
+	grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+	list-style: none;
+	margin: 0 0 18px;
+	padding: 0;
+}
+
+.laundry-status-timeline__step {
+	color: #646970;
+	font-size: 12px;
+	font-weight: 600;
+	position: relative;
+}
+
+.laundry-status-timeline__step span {
+	background: #dcdcde;
+	border-radius: 999px;
+	display: block;
+	height: 8px;
+	margin-bottom: 6px;
+	width: 100%;
+}
+
+.laundry-status-timeline__step.is-complete,
+.laundry-status-timeline__step.is-current {
+	color: #1d2327;
+}
+
+.laundry-status-timeline__step.is-complete span {
+	background: #22c55e;
+}
+
+.laundry-status-timeline__step.is-current span {
+	background: #2271b1;
+}
+
+.laundry-order-details {
+	display: grid;
+	gap: 12px;
+	grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+	margin: 0;
+}
+
+.laundry-order-details__item {
+	background: #f6f7f7;
+	border-radius: 6px;
+	padding: 12px;
+}
+
+.laundry-order-details dt {
+	color: #646970;
+	font-size: 12px;
+	font-weight: 700;
+	margin-bottom: 4px;
+}
+
+.laundry-order-details dd {
+	margin: 0;
+}
+
+.laundry-order-actions {
+	margin: 16px 0 0;
+}
+
+@media (max-width: 600px) {
+	.laundry-order-card__header {
+		display: block;
+	}
+
+	.laundry-payment-badge {
+		margin-top: 8px;
+	}
+}

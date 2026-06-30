@@ -1,0 +1,130 @@
+/**
+ * Admin styles for Laundry Service Plugin.
+ */
+.laundry-pricing-metabox {
+	max-width: 100%;
+}
+
+.laundry-pricing-table th {
+	font-weight: 600;
+}
+
+.laundry-pricing-table th:nth-child(2),
+.laundry-pricing-table th:nth-child(3),
+.laundry-pricing-table th:nth-child(4) {
+	width: 140px;
+}
+
+.laundry-pricing-table th:nth-child(5) {
+	width: 90px;
+}
+
+.laundry-pricing-table input[readonly] {
+	background: #f6f7f7;
+}
+
+.laundry-pricing-summary {
+	border-top: 1px solid #dcdcde;
+	margin-top: 16px;
+	padding-top: 12px;
+}
+
+.laundry-pricing-summary p {
+	display: flex;
+	justify-content: space-between;
+	margin: 6px 0;
+	max-width: 360px;
+}
+
+.laundry-driver-dashboard {
+	max-width: 1280px;
+}
+
+.laundry-driver-grid {
+	display: grid;
+	gap: 20px;
+	grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+	margin-top: 18px;
+}
+
+.laundry-driver-section {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 16px;
+}
+
+.laundry-driver-section h2 {
+	margin: 0 0 14px;
+}
+
+.laundry-driver-cards {
+	display: grid;
+	gap: 14px;
+}
+
+.laundry-driver-card {
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 14px;
+}
+
+.laundry-driver-card__header {
+	align-items: flex-start;
+	display: flex;
+	gap: 12px;
+	justify-content: space-between;
+	margin-bottom: 12px;
+}
+
+.laundry-driver-card h3 {
+	margin: 0;
+}
+
+.laundry-driver-status {
+	background: #e7f5ff;
+	border-radius: 999px;
+	color: #075985;
+	display: inline-flex;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 1;
+	padding: 7px 10px;
+	white-space: nowrap;
+}
+
+.laundry-driver-details {
+	display: grid;
+	gap: 10px;
+	grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+	margin: 0;
+}
+
+.laundry-driver-details div {
+	background: #f6f7f7;
+	border-radius: 6px;
+	padding: 10px;
+}
+
+.laundry-driver-details dt {
+	color: #646970;
+	font-size: 12px;
+	font-weight: 700;
+	margin-bottom: 4px;
+}
+
+.laundry-driver-details dd {
+	margin: 0;
+}
+
+.laundry-driver-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.laundry-driver-empty {
+	color: #646970;
+	margin: 0;
+}
